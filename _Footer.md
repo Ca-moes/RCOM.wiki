@@ -1,0 +1,1 @@
+Feito por [André Gomes](https://github.com/Ca-moes) e [Filipe Recharte](https://github.com/filiperecharte)
