@@ -1,3 +1,4 @@
+- [Limpar Configurações](https://github.com/Ca-moes/RCOM/wiki/Limpar-Configura%C3%A7%C3%B5es)
 - [Experiência 1](https://github.com/Ca-moes/RCOM/wiki/Experi%C3%AAncia-1)
 - [Experiência 2](https://github.com/Ca-moes/RCOM/wiki/Experi%C3%AAncia-2)
 - [Experiência 3](https://github.com/Ca-moes/RCOM/wiki/Experi%C3%AAncia-3)
